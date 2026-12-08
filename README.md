@@ -32,4 +32,4 @@ A Django app where staff check in and out by scanning the QR code on an ID card 
 
 I'm open to remote roles and contract work.
 
-[mohsin.io](https://mohsin.io) · [LinkedIn](https://www.linkedin.com/in/mohsinraza010/) · [contact@mohsin.io](mailto:contact@mohsin.io)
+[mohsin.io](https://mohsin.io) · [LinkedIn](https://www.linkedin.com/in/mohsinraza010/) · [mohsin@mohsin.io](mailto:mohsin@mohsin.io)
