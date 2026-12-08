@@ -1,40 +1,35 @@
-# Hi there, I'm Mohsin 👋
+# Mohsin Raza
 
-Welcome to my GitHub profile! I'm a **Full-Stack Web Developer** with a passion for crafting efficient, scalable, and high-performance applications. With expertise in both backend and frontend technologies, I thrive on transforming ideas into real-world applications.
+I'm a full-stack engineer in Karachi, Pakistan (UTC+5). For nine years I've built web apps and automation for businesses, mostly with Python (Django, FastAPI) on the back end and TypeScript (React, Next.js) on the front end. These days a lot of that work involves LLMs: retrieval, evaluation, and the queues and limits that keep an AI feature affordable.
 
-### 🚀 About Me
+Most of my work sits in private client repositories. The projects below are the ones I can show.
 
-- 💼 Freelance Python Developer with 7+ years of experience
-- 🎓 Self-taught developer with a relentless drive to learn and improve
-- 🌐 Checkout my portfolio: [mohsin.io](https://mohsin.io)
-- 🌍 Based in Karachi, Pakistan
-- 💡 Interested in AI, SaaS development, and open-source contributions
-- ⚙️ Tech Stack: Python, Django, Flask, FastAPI, JavaScript, React, Vue, Next.js, TailwindCSS, Docker, AWS, and more!
+## Projects
 
-### 💻 My Skill Set
+**[Toolrr](https://github.com/mohsiniscoding/toolrr)** · [toolrr.com](https://toolrr.com)<br>
+A site of 162 free online tools that I built and run. Next.js on the front, and a Cloudflare Workers API with its own job queue behind the AI tools. The code is private, so the repo walks through how it is designed, tested and released.
 
-Here’s a snapshot of my key skills:
+**[AI Support Assistant](https://github.com/mohsiniscoding/ai-support-assistant)**<br>
+A RAG app that drafts customer-support replies from a company's own guidelines. It checks every quoted passage against the source and escalates when the guidelines don't cover the question. Django REST, Postgres with pgvector, React, and an evaluation suite that scores the replies.
 
-- **Backend Development:** Python, Django, Flask, FastAPI, PostgreSQL, MongoDB
-- **Frontend Development:** JavaScript, React, Vue, Next.js, TailwindCSS, HTML5, CSS3
-- **DevOps & Cloud:** Docker, AWS (EC2, Lambda, Serverless), GitHub, GitLab CI/CD
-- **Database Management:** PostgreSQL, Firestore, MongoDB
-- **Others:** REST APIs, Microservices, Web Security, Content Security Policy
+**[fastapi-evil](https://github.com/mohsiniscoding/fastapi-evil)** · [PyPI](https://pypi.org/project/fastapi-evil/)<br>
+A drop-in replacement for FastAPI that slows requests down on purpose. Useful for testing timeouts and retry logic without setting up a service mesh.
 
-### 🌱 What I'm Currently Working On
+**[HandDraw](https://github.com/mohsiniscoding/handdraw)** · [try it](https://experiments.mohsin.io/handdraw)<br>
+Draw in the air with your index finger. Webcam hand tracking with MediaPipe and Three.js, in a single HTML file with no backend.
 
-- Building advanced web applications for clients on platforms like Fiverr and Upwork
-- Experimenting with AI-driven SaaS ideas
-- Contributing to open-source projects that solve real-world problems
-- Enhancing my portfolio with new and innovative projects
+**[Employee Attendance](https://github.com/mohsiniscoding/employee-attendance-django)**<br>
+A Django app where staff check in and out by scanning the QR code on an ID card the app generates for them.
 
-### 🔗 Connect with Me
+## What I work with
 
-- Portfolio: [mohsin.io](https://mohsin.io)
-- LinkedIn: [Connect on LinkedIn](https://www.linkedin.com/in/mohsin-raza-b0051116b/)
-- Fiverr: [Hire me on Fiverr](https://fiverr.com/mohsin_rizz)
-- Email: [Get in Touch](mailto:contact@mohsin.io)
+- **Back end:** Python, Django, FastAPI, PostgreSQL
+- **Front end:** TypeScript, React, Next.js, Tailwind CSS
+- **Infrastructure:** Cloudflare Workers, AWS, Docker, GitHub Actions
+- **AI:** retrieval with pgvector, structured output, evaluation suites, prompt-injection defenses
 
-Feel free to explore my repositories and don't hesitate to reach out if you have any questions or would like to collaborate!
+## Contact
 
-🌟 **Remember to star the repos you find useful!**
+I'm open to remote roles and contract work.
+
+[mohsin.io](https://mohsin.io) · [LinkedIn](https://www.linkedin.com/in/mohsinraza010/) · [contact@mohsin.io](mailto:contact@mohsin.io)
